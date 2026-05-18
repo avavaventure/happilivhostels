@@ -6,8 +6,8 @@ import VissionMission from "./Components/VissionMission";
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About HappiLiv Hostel- Our Story & Mission',
-  description: 'Learn about HappiLiv\'s mission to provide premium hostel accommodation. Discover our vision, values, and commitment to guest satisfaction.',
+  title: 'About HappiLiv Hostel - Our Story & Mission',
+  description: 'Learn about HappiLiv's mission to provide premium hostel accommodation. Discover our vision, values, and commitment to guest satisfaction.',
 };
 
 export default function About() {
